@@ -37,7 +37,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env
 .env*.local
 .env.development.local
 .env.test.local
@@ -54,7 +53,6 @@ next-env.d.ts
 prisma/migrations
 
 # IDE
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -132,9 +130,6 @@ coverage
 .yarn-integrity
 
 # dotenv environment variable files
-.env.development
-.env.test
-.env.production
 
 # Stores VSCode versions used for testing
 .vscode-test
@@ -144,3 +139,4 @@ coverage
 
 # Sentry
 .sentryclirc
+config.bat
