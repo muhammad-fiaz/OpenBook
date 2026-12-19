@@ -10,8 +10,7 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/muhammad-fiaz/OpenBook?style=flat-square)](https://github.com/muhammad-fiaz/OpenBook/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/muhammad-fiaz/OpenBook?style=flat-square)](https://github.com/muhammad-fiaz/OpenBook/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/muhammad-fiaz/OpenBook?style=flat-square)](https://github.com/muhammad-fiaz/OpenBook/network/members)
-
-
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 [Report Bug](https://github.com/muhammad-fiaz/OpenBook/issues) · [Request Feature](https://github.com/muhammad-fiaz/OpenBook/issues)
 
@@ -19,20 +18,19 @@
 
 Open Book is a self-hosted, personal accounting and finance application designed for individuals and small businesses. It provides invoicing, expenses, reporting, products, clients, and basic bookkeeping features with a privacy-first approach.
 
-
 ## Table of Contents
 
 - [Open Book](#open-book)
-  - [Table of Contents](#table-of-contents)
-  - [Features](#features)
-  - [Built With](#built-with)
-  - [Getting Started](#getting-started)
-    - [Prerequisites](#prerequisites)
-    - [Installation](#installation)
-    - [Database Setup](#database-setup)
-  - [Production](#production)
-  - [Contributing](#contributing)
-  - [License](#license)
+ - [Table of Contents](#table-of-contents)
+ - [Features](#features)
+ - [Built With](#built-with)
+ - [Getting Started](#getting-started)
+ - [Prerequisites](#prerequisites)
+ - [Installation](#installation)
+ - [Database Setup](#database-setup)
+ - [Production](#production)
+ - [Contributing](#contributing)
+ - [License](#license)
 
 ## Features
 
@@ -75,60 +73,60 @@ Ensure you have the following installed:
 
 1.  **Clone the repository**
 
-    ```bash
-    git clone https://github.com/muhammad-fiaz/OpenBook.git
-    cd OpenBook
-    ```
+ ```bash
+ git clone https://github.com/muhammad-fiaz/OpenBook.git
+ cd OpenBook
+ ```
 
 2.  **Install dependencies**
 
-    Using npm:
-    ```bash
-    npm install
-    ```
+ Using npm:
+ ```bash
+ npm install
+ ```
 
-    Or using Bun:
-    ```bash
-    bun install
-    ```
+ Or using Bun:
+ ```bash
+ bun install
+ ```
 
 3.  **Configure Environment Variables**
 
-    Copy the example environment file to `.env`:
+ Copy the example environment file to `.env`:
 
-    ```bash
-    cp .env-example .env
-    ```
+ ```bash
+ cp .env-example .env
+ ```
 
-    Open `.env` and populate the necessary variables, particularly your database connection string and authentication secrets.
+ Open `.env` and populate the necessary variables, particularly your database connection string and authentication secrets.
 
 ### Database Setup
 
 1.  **Run Migrations**
 
-    Apply the Prisma migrations to your local database:
+ Apply the Prisma migrations to your local database:
 
-    ```bash
-    npx prisma migrate dev
-    ```
+ ```bash
+ npx prisma migrate dev
+ ```
 
 2.  **Seed Database (Optional)**
 
-    If there are seed scripts available, run them to populate initial data:
+ If there are seed scripts available, run them to populate initial data:
 
-    ```bash
-    npx prisma db seed
-    ```
+ ```bash
+ npx prisma db seed
+ ```
 
 3.  **Start Development Server**
 
-    ```bash
-    npm run dev
-    # or
-    bun run dev
-    ```
+ ```bash
+ npm run dev
+ # or
+ bun run dev
+ ```
 
-    The application should now be running at `http://localhost:3000`.
+ The application should now be running at `http://localhost:3000`.
 
 ## Production
 
@@ -136,15 +134,15 @@ To build and run the application for production:
 
 1.  **Build the application**
 
-    ```bash
-    npm run build
-    ```
+ ```bash
+ npm run build
+ ```
 
 2.  **Start the server**
 
-    ```bash
-    npm start
-    ```
+ ```bash
+ npm start
+ ```
 
 ## Contributing
 
@@ -156,3 +154,6 @@ Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file for guidelines on ho
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
