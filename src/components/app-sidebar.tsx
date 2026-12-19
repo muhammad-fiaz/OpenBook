@@ -19,7 +19,6 @@ import {
   FileCheck,
   Clock,
   PieChart,
-  Heart,
   Github,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -92,22 +91,6 @@ export function MobileSidebar() {
 
         </nav>
         <div className="border-t p-3 space-y-1">
-          <Link
-            href="https://github.com/sponsors/muhammad-fiaz"
-            target="_blank"
-            className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-sidebar-foreground/70 transition-colors hover:bg-sidebar-accent/50 hover:text-sidebar-accent-foreground"
-          >
-            <Github className="h-4 w-4 shrink-0" />
-            <span>Sponsor on GitHub</span>
-          </Link>
-          <Link
-            href="https://pay.muhammadfiaz.com"
-            target="_blank"
-            className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-sidebar-foreground/70 transition-colors hover:bg-sidebar-accent/50 hover:text-sidebar-accent-foreground"
-          >
-            <Heart className="h-4 w-4 shrink-0 text-red-500 fill-red-500/10" />
-            <span>Donate</span>
-          </Link>
         </div>
       </SheetContent>
     </Sheet>
@@ -182,30 +165,8 @@ export function AppSidebar() {
         })}
       </nav>
 
-      {/* Sponsor & Donate - Fixed Bottom */}
+      {/* Sponsor - Fixed Bottom */}
       <div className={cn("border-t p-3 space-y-1", isCollapsed ? "flex flex-col items-center" : "")}>
-        <Link
-          href="https://github.com/sponsors/muhammad-fiaz"
-          target="_blank"
-          className={cn(
-             "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-sidebar-foreground/70 transition-colors hover:bg-sidebar-accent/50 hover:text-sidebar-accent-foreground",
-             isCollapsed && "justify-center px-2"
-          )}
-        >
-          <Github className="h-4 w-4 shrink-0" />
-          {!isCollapsed && <span>Sponsor on GitHub</span>}
-        </Link>
-        <Link
-          href="https://pay.muhammadfiaz.com"
-          target="_blank"
-          className={cn(
-             "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-sidebar-foreground/70 transition-colors hover:bg-sidebar-accent/50 hover:text-sidebar-accent-foreground",
-             isCollapsed && "justify-center px-2"
-          )}
-        >
-          <Heart className="h-4 w-4 shrink-0 text-red-500 fill-red-500/10" />
-          {!isCollapsed && <span>Donate</span>}
-        </Link>
       </div>
     </motion.aside>
   );
